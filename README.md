@@ -1,4 +1,4 @@
-# Files Transfer MCP
+# File Transfer MCP
 
 A Python [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server that lets an AI client upload local files and folders to Google Drive and share them with email recipients.
 
@@ -87,7 +87,7 @@ For example, the server command on Windows can be:
 
 ```json
 {
-  "command": "C:\\path\\to\\files-transfer-mcp\\.venv\\Scripts\\python.exe",
+  "command": "C:\\path\\to\\file-transfer-mcp\\.venv\\Scripts\\python.exe",
   "args": ["-m", "file_transfer_mcp"],
   "env": {
     "ALLOWED_ROOTS": "C:\\Users\\YOUR_USER\\Documents;C:\\Users\\YOUR_USER\\Desktop",
