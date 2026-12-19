@@ -1,7 +1,7 @@
 {
   "mcpServers": {
     "file-transfer": {
-      "command": "C:\\path\\to\\file-transfer-mcp\\.venv\\Scripts\\python.exe",
+      "command": "C:\\path\\to\\files-transfer-mcp\\.venv\\Scripts\\python.exe",
       "args": ["-m", "file_transfer_mcp"],
       "env": {
         "ALLOWED_ROOTS": "C:\\Users\\YOUR_USER\\Documents;C:\\Users\\YOUR_USER\\Desktop",
