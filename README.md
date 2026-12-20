@@ -4,6 +4,10 @@ A Python [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) server
 
 Uploads are **not shared automatically**. Sharing uses a two-step confirmation flow: the server first returns a preview and a one-time confirmation token, and only sends invitations after the user explicitly approves the preview.
 
+## Demo
+
+[Watch the demo](Demo.mp4).
+
 ## Features
 
 - Upload one file, multiple files, or one or more folders.
