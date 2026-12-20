@@ -107,19 +107,20 @@ class GoogleDriveProvider(StorageProvider):
         try:
             from googleapiclient.discovery import build
             import httplib2
+            import google_auth_httplib2
         except ImportError as exc:
             raise ProviderError(
                 "Google libraries are missing. Run: pip install -r requirements.txt"
             ) from exc
 
-        self._http = httplib2.Http(
-            timeout=settings.request_timeout_seconds
+        self._http = google_auth_httplib2.AuthorizedHttp(
+            load_credentials(settings),
+            http=httplib2.Http(timeout=settings.request_timeout_seconds),
         )
 
         self._svc = build(
             "drive",
             "v3",
-            credentials=load_credentials(settings),
             http=self._http,
             cache_discovery=False,
         )
